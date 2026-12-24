@@ -4,8 +4,8 @@ github.com/gophercloud/gophercloud/v2 v2.16.0 h1:qhQKoU5mNX8hp4YVN5eks8Y6zFFlBAM
 github.com/gophercloud/gophercloud/v2 v2.16.0/go.mod h1:4fs5I9VH6Wg2LyocDL9xf0ASb8VD63tyLA8sgAX/69U=
 github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d h1:0GYmnbSG4J6lqrYUGTFm/5KRQhgZaB+ix9MjU/s9M78=
 github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d/go.mod h1:YgKL2gW4a4IrYCjXSuaJvMlU3sX+7T2w0d3Wd+4KUOA=
-github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYKQd/L/a71Lsg=
-github.com/sapcc/go-api-declarations v1.25.1/go.mod h1:bJkK8wphzlmUmN5lxBv8BbfxUXMOkW+UiC10xBHXsFs=
+github.com/sapcc/go-api-declarations v1.26.0 h1:qjbaqGCaArityLhq6weVSuIMxSEHqgMq08bmGxhMcgU=
+github.com/sapcc/go-api-declarations v1.26.0/go.mod h1:xY0s3Un988pSX5Jh2QRaj7a0d8MQuuWQeNFVjtkJxeU=
 go.xyrillian.de/gg v1.22.0 h1:PmGC4oL1g24hJhO7r5f9iVSiC+OsphmPvOdG0KG0qqo=
 go.xyrillian.de/gg v1.22.0/go.mod h1:vtnzywY+fM0yVNdPZ1aunjhE/P0iBs7t/rB9rCo6hFE=
 golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
